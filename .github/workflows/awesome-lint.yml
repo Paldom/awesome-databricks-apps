@@ -28,4 +28,4 @@ jobs:
         with:
           node-version: 24
       - name: Lint README with awesome-lint
-        run: npx --yes awesome-lint
+        run: npx --yes awesome-lint@2.3.0

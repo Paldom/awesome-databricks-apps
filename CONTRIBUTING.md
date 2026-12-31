@@ -4,13 +4,13 @@ Send one pull request per link. That keeps reviews short.
 
 ## What belongs here
 
-An entry has to meet all three rules. They also apply to the entries that are already in the list.
+An entry has to meet all three rules. They also apply to the entries that are already in the list. Only the community section is about Databricks in general.
 
 1. **It is about Databricks Apps**: building, deploying or operating them. General pages on Unity Catalog, MLflow, Genie or model serving do not belong here.
-2. **It can be used today.** The link works, the project runs, and its README says that it is a Databricks App or helps to build one.
+2. **It can be used today.** The link works. A project has a README that says how to run it as a Databricks App, or how it helps to build one.
 3. **Code has a clear license**, as a file or in the README.
 
-Projects without a change for two years may be removed. The list is reviewed about every three months.
+Meeting the rules does not guarantee a place: the maintainer picks what is most useful. Projects without a change for two years may be removed. The list is reviewed about every three months.
 
 If you add your own project, or your company's, say so in the pull request. Entries by the maintainer are marked as such and follow the same rules.
 

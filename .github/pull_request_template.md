@@ -7,4 +7,4 @@
 - [ ] Code has a clear license
 - [ ] The format is `- [Name](URL) - One sentence with a period.`
 - [ ] `npx awesome-lint` passes
-- [ ] It is not my own project, or I say so above
+- [ ] It is not from me or my company, or I say so above
