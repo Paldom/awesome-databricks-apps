@@ -22,8 +22,8 @@ Every entry is about Databricks Apps, or has a part that is. Links and licenses 
 
 - [Databricks Apps documentation](https://docs.databricks.com/aws/en/dev-tools/databricks-apps) - Official documentation, with a page for every topic.
 - [Databricks Developer](https://developers.databricks.com/) - Official developer site with guides and templates for Apps, Lakebase and agents.
-- [Best practices](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/best-practices) - Official rules for security, performance and state.
-- [Pricing](https://www.databricks.com/product/pricing/databricks-apps) - Price per compute size; a running app is billed even when nobody uses it.
+- [Best practices](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/best-practices) - Official rules for security and performance.
+- [Pricing](https://www.databricks.com/product/pricing/databricks-apps) - Price per hour for each compute size.
 
 ## SDKs and tools
 
@@ -40,12 +40,12 @@ Every entry is about Databricks Apps, or has a part that is. Links and licenses 
 - [Agent template](https://github.com/databricks/app-templates/tree/main/agent-langgraph) - LangGraph agent with a chat interface.
 - [MCP server template](https://github.com/databricks/app-templates/tree/main/mcp-server-hello-world) - Minimal custom MCP server.
 - [Databricks Apps Examples](https://github.com/databricks-solutions/databricks-apps-examples) - Small apps that each show one pattern, such as authentication, Genie or SQL warehouses.
-- [Databricks Apps Cookbook](https://github.com/databricks-solutions/databricks-apps-cookbook) - Snippets for Streamlit, Dash, FastAPI and Reflex; "experimental, for demonstration only" in its own words.
+- [Databricks Apps Cookbook](https://github.com/databricks-solutions/databricks-apps-cookbook) - Snippets for Streamlit, Dash, FastAPI and Reflex; "meant for demonstration purposes only", in its own words.
 
 ## Guides by topic
 
 - [Authorization](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/auth) - When to use the app's identity and when the user's.
-- [Compute size](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/compute-size) - Sizes, prices per hour and when to scale out.
+- [Compute size](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/compute-size) - Which size fits which app.
 - [CI/CD with GitHub Actions](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/cicd-github-actions) - Deployment without stored secrets.
 - [Telemetry](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/observability) - Logs, traces and metrics in Unity Catalog tables.
 - [Lakebase](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/lakebase) - Add a PostgreSQL database to an app.
